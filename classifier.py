@@ -1,6 +1,5 @@
 """
 Iris Flower Classification using K-Nearest Neighbors (KNN)
-Author: [Your Name]
 Description:
     A supervised machine learning project that classifies iris flowers
     into three species (Setosa, Versicolor, Virginica) based on

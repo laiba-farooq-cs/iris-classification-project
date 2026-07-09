@@ -1,4 +1,4 @@
-# 🌸 Iris Flower Classification using K-Nearest Neighbors (KNN)
+# Iris Flower Classification using K-Nearest Neighbors (KNN)
 
 A supervised machine learning project that classifies iris flowers into three
 species — **Setosa**, **Versicolor**, and **Virginica** — based on sepal and
@@ -10,7 +10,7 @@ learning and classification.
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 | Item | Details |
 |------|---------|
@@ -23,7 +23,7 @@ learning and classification.
 
 ---
 
-## 🧠 How It Works
+##  How It Works
 
 1. **Load Data** — The Iris dataset is loaded directly from `sklearn.datasets`.
 2. **Explore Data** — Basic statistics and class distribution are printed.
@@ -38,7 +38,7 @@ learning and classification.
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 iris-classification-project/
@@ -54,11 +54,11 @@ iris-classification-project/
 
 ---
 
-## ⚙️ Installation & Usage
+##  Installation & Usage
 
 Clone the repository:
 ```bash
-git clone https://github.com/<your-username>/iris-classification-project.git
+git clone https://github.com/laiba-farooq-cs iris-classification-project.git
 cd iris-classification-project
 ```
 
@@ -79,7 +79,7 @@ The script will:
 
 ---
 
-## 📊 Results
+##  Results
 
 - **Accuracy:** ~96–97%
 - **F1 Score:** ~0.96
@@ -89,7 +89,7 @@ The script will:
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - Python 3
 - scikit-learn
@@ -98,7 +98,7 @@ The script will:
 
 ---
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 - Compare KNN with other algorithms (Logistic Regression, SVM, Decision Tree)
 - Add cross-validation instead of a single train/test split
@@ -106,6 +106,6 @@ The script will:
 
 ---
 
-## 📄 License
+##  License
 
 This project is open-source under the MIT License.
